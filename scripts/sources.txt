@@ -1,0 +1,5 @@
+# Edite/adicione as que preferir (uma por linha)
+https://store.steampowered.com/feeds/news/app/730/       # Steam/CS2
+https://www.hltv.org/rss/news                            # HLTV (geral; inclui CS2)
+https://www.dexerto.com/counter-strike/feed/            # Dexerto CS
+https://www.gosugamers.net/counter-strike/news/rss      # GosuGamers CS
